@@ -1,0 +1,257 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #e9e9ea;
+    font-family: copperplate, sans-serif;
+}
+
+header {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    background-color: white;
+    width: 100%;
+    height: 8.04rem;
+    align-items: center;  
+    position: sticky;
+    top: 0;
+}
+
+nav {
+    text-align: right;
+    padding-right: 100px;
+}
+
+nav a{
+    margin-right: 2.68rem;
+    text-decoration: none;
+  }
+
+nav a.active {
+    background-color: #bac8ff;
+    color: #ffffff;
+    padding: .54rem .54rem;
+    border-radius: .27rem;
+    border: none;
+}
+
+#branding {
+    display: flex;
+    align-items: center;
+    gap: .54rem;
+    padding-left: 1.07rem;
+}
+#branding h1 {
+    color: #1d3180;
+    font-family: hoefler-text, serif;
+    text-shadow: -0.05rem -0.05rem 0 #ccc, .05rem -0.05rem 0 #ccc,
+          -0.1rem 0.1rem 0 #ccc, 0.1rem 0.1rem 0 #ccc;
+}
+#logo {
+    width: 5.36rem;
+    height: auto;
+}
+
+#ldjin {
+    display: flex;
+    width: 80vw;
+    height: auto;
+    margin: 0 auto;
+}
+#opening-play {
+    position: relative;
+        z-index: -1;
+}
+#call-out {
+    position: absolute;
+    top: 8rem;
+    transform: rotate(-20deg);
+    color: #cccccc;
+    font-size: 2vw;
+    text-shadow: black 2px 2px 2px;
+}
+
+.title1 {
+    position: absolute;
+    bottom: 1rem;
+    right: 5rem;
+    color: #80721D;
+
+}
+
+.title1 h2 {
+    font-size: 3vw;
+    text-shadow: black 2px 2px 2px;
+    margin: 0;
+}
+
+.title1 h3 {
+    font-size: 2vw;
+     text-shadow: black 2px 2px 2px;
+     margin: 0;
+}
+
+#journey {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: .27rem .27rem .8rem rgba(0, 0, 0, 0.3);
+    border-radius: .54rem;
+}
+
+#season-plays {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.07rem;
+    width: 80vw;
+    margin: 2.68rem auto;
+
+}
+#season-plays img {
+    width: 100%;
+    height: auto;
+    border-radius: .54rem;
+}
+
+.title {
+    font-family: hoefler-text, serif;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+.author {
+    font-family: hoefler-text, serif;
+    font-size: 1rem;
+    font-style: italic;
+    margin-top: .27rem;
+}
+#new-works-container {
+    position: relative;
+    z-index: -1;
+}
+#new-works-series {
+    position: absolute;
+    bottom: 3.5rem;
+    right: .5rem;
+    color: white;
+    font-size: 1.5vw;
+}
+
+#box-office {
+    gap: 1.07rem;
+    /* width: 100vw; */
+    
+    padding: .54rem 0 1.07rem 3.57rem;
+    background-color: #7e2727;
+    color: #ccc;
+}
+
+#box-office-title {
+    font-size: 2.5rem;
+    margin-bottom: 1.07rem;
+}
+#forms {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.07rem;
+}
+
+#tickets fieldset {
+    border: none;
+    width: 50%;
+}
+
+legend {
+    font-size: 1rem;
+    font-weight: bold;
+    margin-bottom: .54rem;
+}
+
+#mailing-list {
+    display: block;
+    padding-left: 1.07rem;
+    width: 80%;
+}
+#mailing-list div {
+    margin-bottom: 20px;
+}
+
+.submit-button {
+    background-color: #fff6ba;
+    color: #1d3180;
+    border: none;
+    padding: .54rem 1.07rem;
+    border-radius: .27rem;
+    cursor: pointer;
+    font-family: copperplate, sans-serif;
+    font-size: 1rem;
+    display: block;
+    margin: auto;
+    margin-top: 1.07rem;
+}
+
+#patronage {
+    display: block;
+    line-height: 1.25rem;
+    padding-left: 1.07rem;
+    margin-right: 4.69rem;
+}
+#support {
+    display: block;
+    width: 5.36rem;
+    height: auto;
+    background-color: #fff6ba;
+    color: #1d3180;
+    border: none;
+    padding: .54rem 1.07rem;
+    border-radius: .27rem;
+    cursor: pointer;
+    text-align: center;
+    margin: 1.07rem auto 0 auto;
+    text-decoration: none;
+}
+
+#staff {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.07rem;
+    width: 80vw;
+    margin: 2.68rem auto;
+}
+
+#staff img {
+    width: 80%;
+    height: auto;
+    border-radius: .54rem;
+}
+
+#executive-staff {
+    margin: 1.07rem 0 0 2.68rem;
+    font-size: 2rem;
+}
+
+footer{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    background-color: #1d3180;
+    color: white;
+    padding: 0 0 0 2.68rem;
+}
+
+#footer-star {
+    width: 2rem;
+    height: auto;
+    vertical-align: middle;
+
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
+#about {
+    display:grid
+}
+#help {
+    display:grid
+}

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <script src="https://kit.fontawesome.com/862ac1183a.js" crossorigin="anonymous"></script>    
+    <title>North Star Playhouse</title>
+</head>
+<body>
+    <header>
+        <div id="branding">
+            <img id="logo" src="images/star.svg" alt="North Star Playhouse Logo">
+            <h1>North Star Playhouse</h1>
+        </div>
+
+        <nav>
+            <a class="active" href="#home">Home</a>
+            <a href="#season">Season</a>
+            <a href="#tickets">Tickets</a>
+            <a href="#about">About NSP</a>
+        </nav>
+    </header>
+    <main>
+        <section id="ldjin"> 
+            
+            <figure id="opening-play"> 
+            <h3 id="call-out">Opening our 27th Season</h3>      
+            <img id="journey" src="images/long-day.jpg" alt="">
+            <figcaption class="title1">
+                <h2>Long Day's Journey Into Night</h2>
+                <h3>By Eugene O'Neill</h3>
+            </figcaption>
+            </figure>        
+        </section>
+        <section id="season-plays">
+            <div id="adventure-capital">
+                <figure >
+                    <div id="new-works-container">
+                        <img src="images/adventure.jpg" alt="">
+                        <div id="new-works-series">New Work Series</div>
+                        <figcaption class="title">Adventure Capital</figcaption>
+                        <figcaption class="author">By Cassandra Leimert</figcaption>
+                    </div>
+                </figure>
+            </div>
+            <figure id="color-purple">
+                <img src="images/colorpurple.png" alt="">
+                <figcaption class="title">The Color Purple</figcaption>
+                <figcaption class="author">Book by Marsha Norman <br>Music and Lyrics by Brenda Russell, Allee Willis, and Stephen Bray</figcaption>
+
+            </figure>
+            <figure id="blithe-spirit">
+                <img src="images/blithe_spirit.jpeg" alt="">
+                <figcaption class="title">Blithe Spirit</figcaption>
+                <figcaption class="author">Book by Noël Coward</figcaption>
+            </figure>
+        </section>
+
+        <section id="box-office">
+            <h2 id="box-office-title">Box Office</h2>
+            <div id="forms">                
+                <form id="tickets">
+                    <h2>Purchase Tickets</h2>
+                    <fieldset>
+                        <legend>Select Ticket Type:</legend>
+                        <div id="radio-option">
+                            <input type="radio" id="choice1" name="ticket" value="Season Subscription" checked>
+                            <label for="choice1">Season Subscription</label> 
+                        </div>
+                        <div id="radio-option">
+                            <input type="radio" id="choice2" name="ticket" value="By Play">
+                            <label for="choice2">By Play</label> 
+                        </div>
+                        <div id="radio-option">
+                            <input type="radio" id="choice3" name="ticket" value="Group Purchase">
+                            <label for="choice3">Group Purchase</label>
+                        </div>
+                        <div>
+                            <button type="submit" class="submit-button">Submit</button>
+                        </div>
+                    </fieldset>
+                </form>
+            
+                
+                <form id="mailing-list">
+                    <h2>Mailing List</h2>
+                    <p>Stay updated with our latest news and events!</p>
+                    <div>
+                        <label for="patron-name">Full Name: </label> 
+                        <input type="text" id="patron-name" name="full-name" size="20">
+                    </div>
+                    <div>
+                        <label for="patron-email">Email Address:</label>
+                        <input type="email" id="patron-email" name="email" size="20">
+                    </div>
+                    <div>
+                        <button type="submit" class="submit-button">Submit</button>
+                    </div>
+                </form>
+                
+                <form id="patronage">
+                    <h2>Patronage</h2>
+                    <p>North Star Playhouse thrives because of our patrons! Whether it is a single ticket for a show or a donation from a generous benefactor, it all goes toward producing the quality and excellence you have come to expect. Please consider becoming a patron of NSP.</p>
+                    <div>
+                        <a href="#support" id="support">Support</a>
+                    </div>
+                </form>
+             </div>
+        </section>
+
+        <h2 id="executive-staff">Executive Staff</h2>
+        <section id="staff">
+
+            <figure>
+                
+                <a href="#"><img src="images/ebu2.jpg" alt="Ebu Ogonte"></a>
+                <figcaption class="title">Ebu Ogonte</figcaption>
+                <figcaption class="author">Artistic Director</figcaption>
+            </figure>
+            <figure>
+                <a href="#"><img src="images/kyle.jpg" alt="Kyle MacNamara"></a>
+                <figcaption class="title">Kyle MacNamara</figcaption>
+                <figcaption class="author">Executive Producer</figcaption>
+            </figure>
+            <figure>
+                <a href="#"><img src="images/natalia.jpg" alt="Natalia Jimenez"></a>
+                <figcaption class="title">Natalia Jimenez</figcaption>
+                <figcaption class="author">Director of Development</figcaption>
+            </figure>
+        </section>
+    </main>
+    <footer>
+        <div id="social">
+        <h2>Connect with <img id="footer-star" src="images/star.svg" alt="">NSP</h2>
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-x-twitter"></i>
+        <i class="fa-brands fa-tiktok"></i>
+        <p>&copy; 2025 North Star Playhouse</p>
+        </div>
+        <div id="about">
+        <h2>About Us</h2>
+        <a href="">NSP History</a>
+        <a href="">Show Archive</a>
+        </div>
+        <div id="help">
+            <h2>Help</h2>
+            <a href="">Contact Us</a>
+            <a href="">FAQ</a>
+        </div>
+
+    </footer>
+</body>
+</html>
